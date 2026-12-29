@@ -3,23 +3,9 @@
 ## About the project
 Paste the full contents of `about_the_project.md`.
 
-## Built with (15 tags)
+## Built with (16 tags — paste as one comma-separated line; no tag starts with `(` or `/`)
 ```text
-Python 3.11
-Lark (LALR parser)
-Streamlit
-Pandas
-Pytest
-Domain-Specific Language (DSL)
-Custom AST
-Semantic Analyzer
-Conflict Linter
-Tree-Walking Interpreter
-Explainability Engine
-Local Audit Log
-CLI
-JSON / CSV Export
-Material Icons
+Python 3.11, Lark LALR parser, Streamlit, Pandas, Pytest, Domain-Specific Language, DSL, Custom AST, Semantic Analyzer, Conflict Linter, Tree-Walking Interpreter, Explainability Engine, Local Audit Log, CLI, JSON and CSV Export, Material Icons
 ```
 
 ## Try it out links
