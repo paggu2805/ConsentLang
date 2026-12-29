@@ -1,0 +1,13 @@
+# 01 — Basic policy with default deny and no consent events
+POLICY "Basic Policy"
+VERSION "1.0"
+DEFAULT DENY
+
+DATA email CLASSIFICATION PERSONAL
+PURPOSE analytics
+
+REQUEST email FOR analytics
+AT "2026-06-15"
+
+CHECK ALL
+EXPLAIN ALL

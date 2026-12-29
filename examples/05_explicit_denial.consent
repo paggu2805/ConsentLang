@@ -1,0 +1,24 @@
+# 05 — Purpose-specific explicit denial -> DENY (EXPLICIT_DENIAL)
+POLICY "Explicit Denial Example"
+VERSION "1.0"
+DEFAULT DENY
+
+DATA location CLASSIFICATION SENSITIVE
+PURPOSE campus_navigation
+PURPOSE advertising
+
+GRANT location FOR campus_navigation
+ON "2026-01-10"
+EXPIRES "2027-01-10"
+
+DENY location FOR advertising
+ON "2026-01-10"
+
+REQUEST location FOR campus_navigation
+AT "2026-06-15"
+
+REQUEST location FOR advertising
+AT "2026-06-15"
+
+CHECK ALL
+EXPLAIN ALL

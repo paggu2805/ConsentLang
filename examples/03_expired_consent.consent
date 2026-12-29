@@ -1,0 +1,17 @@
+# 03 — Request after expiration date -> DENY (EXPIRED_GRANT)
+POLICY "Expiration Example"
+VERSION "1.0"
+DEFAULT DENY
+
+DATA email CLASSIFICATION PERSONAL
+PURPOSE analytics
+
+GRANT email FOR analytics
+ON "2026-01-10"
+EXPIRES "2026-06-10"
+
+REQUEST email FOR analytics
+AT "2026-06-15"
+
+CHECK ALL
+EXPLAIN ALL

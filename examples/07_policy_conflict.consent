@@ -1,0 +1,20 @@
+# 07 — Intentionally invalid: contradictory events on the same date
+# Running this file must be rejected by the policy conflict detector.
+POLICY "Conflict Example"
+VERSION "1.0"
+DEFAULT DENY
+
+DATA location CLASSIFICATION SENSITIVE
+PURPOSE analytics
+
+GRANT location FOR analytics
+ON "2026-05-01"
+EXPIRES "2027-05-01"
+
+DENY location FOR analytics
+ON "2026-05-01"
+
+REQUEST location FOR analytics
+AT "2026-06-15"
+
+CHECK ALL

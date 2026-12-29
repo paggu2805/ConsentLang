@@ -1,0 +1,20 @@
+# 04 — Consent withdrawn before request -> DENY (WITHDRAWN)
+POLICY "Withdrawal Example"
+VERSION "1.0"
+DEFAULT DENY
+
+DATA location CLASSIFICATION SENSITIVE
+PURPOSE campus_navigation
+
+GRANT location FOR campus_navigation
+ON "2026-02-01"
+EXPIRES "2026-12-31"
+
+WITHDRAW location FOR campus_navigation
+ON "2026-04-15"
+
+REQUEST location FOR campus_navigation
+AT "2026-06-15"
+
+CHECK ALL
+EXPLAIN ALL

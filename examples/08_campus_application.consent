@@ -1,0 +1,76 @@
+# =========================================
+# CONSENTLANG - CAMPUS APPLICATION
+# =========================================
+
+POLICY "Campus Application"
+
+VERSION "1.0"
+
+DEFAULT DENY
+
+
+# DATA DECLARATIONS
+
+DATA email CLASSIFICATION PERSONAL
+
+DATA location CLASSIFICATION SENSITIVE
+
+DATA browsing_history CLASSIFICATION PERSONAL
+
+DATA study_progress CLASSIFICATION PERSONAL
+
+
+# PURPOSE DECLARATIONS
+
+PURPOSE account_creation
+
+PURPOSE campus_navigation
+
+PURPOSE analytics
+
+PURPOSE advertising
+
+
+# CONSENT GRANTS
+
+GRANT email FOR account_creation
+ON "2026-01-10"
+EXPIRES "2027-01-10"
+
+GRANT location FOR campus_navigation
+ON "2026-02-01"
+EXPIRES "2026-12-31"
+
+
+# EXPLICIT DENIAL
+
+DENY browsing_history FOR advertising
+ON "2026-03-01"
+
+
+# CONSENT WITHDRAWAL
+
+WITHDRAW location FOR campus_navigation
+ON "2026-04-15"
+
+
+# ACCESS REQUESTS
+
+REQUEST email FOR account_creation
+AT "2026-06-15"
+
+REQUEST location FOR campus_navigation
+AT "2026-06-15"
+
+REQUEST browsing_history FOR advertising
+AT "2026-06-15"
+
+REQUEST study_progress FOR analytics
+AT "2026-06-15"
+
+
+# EXECUTE
+
+CHECK ALL
+
+EXPLAIN ALL

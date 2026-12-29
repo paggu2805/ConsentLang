@@ -1,0 +1,17 @@
+[theme]
+base = "dark"
+primaryColor = "#0f766e"
+backgroundColor = "#0b1020"
+secondaryBackgroundColor = "#141d33"
+textColor = "#e8f1fa"
+linkColor = "#5eead4"
+borderColor = "#2a3954"
+codeBackgroundColor = "#10182b"
+codeTextColor = "#e8f1fa"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseRadius = "0.6rem"
+paddingTop = "1.5rem"
+paddingBottom = "2rem"
+showSidebarBorder = true
+chartCategoricalColors = ["#2dd4bf", "#60a5fa", "#f472b6", "#fbbf24", "#a78bfa", "#f87171"]
