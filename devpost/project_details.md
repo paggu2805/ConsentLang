@@ -23,7 +23,7 @@ Material Icons
 ```
 
 ## Try it out links
-1. **GitHub repository** — push this folder to GitHub, then paste `https://github.com/<YOUR-USERNAME>/consentlang` (update the same placeholder in `README.md` if you add one).
+1. **GitHub repository** — live at `https://github.com/paggu2805/ConsentLang` (paste this into Devpost's "Try it out" links).
 2. **Live Studio (optional, free)** — deploy `app.py` on Streamlit Community Cloud and paste the public URL. Judges cannot reach `http://localhost:8502`.
 
 ## Image gallery (upload in this order)
